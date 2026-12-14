@@ -4,8 +4,8 @@ pipeline {
     environment {
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "abh-app"
-        PYTHON = "C:\\Python315\\python.exe"
-        DOCKER = "C:\\Users\\Chandan\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe"
+        PYTHON = "C:\Python315\python.exe"
+        DOCKER = "C:\Users\Chandan\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe"
     }
 
     stages {
